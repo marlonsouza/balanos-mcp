@@ -1,13 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "dev.balanos/balanos-mcp",
-  "description": "Preventive security design Remote MCP server: STRIDE threat modeling, OWASP API routes, applied cryptography, layered CVE mitigations, and AI agent guardrails.",
-  "version": "1.0.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marlonsouza/balanos-mcp",
+  "title": "Balanos Preventive Security Design MCP",
+  "description": "Preventive security MCP: STRIDE threat modeling, OWASP API, cryptography, CVEs & AI guardrails.",
   "websiteUrl": "https://balanos.dev/mcp",
   "repository": {
     "url": "https://github.com/marlonsouza/balanos-mcp",
     "source": "github"
   },
+  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
