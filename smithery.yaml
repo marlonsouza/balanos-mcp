@@ -1,0 +1,18 @@
+name: balanos-mcp
+displayName: Balanos Preventive Security Design MCP
+description: Remote MCP server for STRIDE threat modeling, OWASP API Top 10 routes, applied cryptography, layered CVE mitigations, and OWASP LLM Top 10 AI agent reviews.
+homepage: https://balanos.dev/mcp
+startCommand:
+  type: http
+  url: https://mcp.balanos.dev/mcp
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: Balanos API Key
+        description: API key delivered after subscribing to Balanos Pro at https://balanos.dev/mcp
+  headers:
+    Authorization: "Bearer {{config.apiKey}}"

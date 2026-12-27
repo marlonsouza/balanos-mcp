@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "dev.balanos/balanos-mcp",
+  "description": "Preventive security design Remote MCP server: STRIDE threat modeling, OWASP API routes, applied cryptography, layered CVE mitigations, and AI agent guardrails.",
+  "version": "1.0.0",
+  "websiteUrl": "https://balanos.dev/mcp",
+  "repository": {
+    "url": "https://github.com/marlonsouza/balanos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.balanos.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key issued upon Balanos Pro subscription at https://balanos.dev/mcp",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
